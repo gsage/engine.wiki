@@ -59,6 +59,7 @@ Editor should take initial game config as an input for new project creation.
 ```
 
 This config should be packed into the game bundle.
+
 :clipboard: Editor should be able to override render system settings.
 
 :clipboard: Implement the wizard which has the following flow:
@@ -113,6 +114,7 @@ Camera json example
 ```
 
 ##### Tasks
+
 :clipboard: Move raycasting to the [OgreRenderSystem](RsageFacade/src/systems/OgreRenderSystem.cpp) or better to the separate class.
 
 :clipboard: Track which camera is currently active.
