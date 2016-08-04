@@ -173,8 +173,8 @@ If there is no view found, default one should be used.
 
 Need to implement a system settings editor, it will contain all controls for tasks starting.
 
-- [OgreRenderSystem](RsageFacade/src/systems/OgreRenderSystem.cpp) will have lightmaps and geometry baking tasks.
-- [RecastMovementSystem](RsageFacade/src/systems/RecastMovementSystem.cpp) will have navmesh generation utilities.
+- [OgreRenderSystem](GsageFacade/src/systems/OgreRenderSystem.cpp) will have lightmaps and geometry baking tasks.
+- [RecastMovementSystem](GsageFacade/src/systems/RecastMovementSystem.cpp) will have navmesh generation utilities.
 
 All other system configs should be editable in this view as well.
 
