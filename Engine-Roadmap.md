@@ -6,8 +6,8 @@ New game starts with parsing initial save template.
 
 Save procedure should do the following:
 1. Save player entity fully.
-2. Additionally save player entity location and flags of quest system.
-3. Save all entities in the current location.
+1. Additionally save player entity location and flags of quest system.
+1. Save all entities in the current location.
 
 Save should contain:
 
