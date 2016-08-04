@@ -1,5 +1,5 @@
 # Gsage Engine Wiki
 
 ### Links
-[Roadmap](https://github.com/gsage/engine/wiki/Engine-Roadmap)
-[Issue tracker](https://www.pivotaltracker.com/n/projects/963480)
+1. [Roadmap](https://github.com/gsage/engine/wiki/Engine-Roadmap)
+1. [Issue tracker](https://www.pivotaltracker.com/n/projects/963480)
