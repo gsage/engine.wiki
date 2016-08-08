@@ -18,8 +18,7 @@ Save should contain:
    {
       "location_name":
       ["entity_file_path"]
-   }
-{
+   },
    "id": "player",
 }
 ```
