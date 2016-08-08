@@ -1,4 +1,4 @@
-# Engine v2 Roadmap
+# Engine v2 Roadmap ✅ 
 
 ### Level loading
 
@@ -45,7 +45,7 @@ Save should contain:
   1. If object is static, fire ground click with according ray cast intersection position.
 1. Movement system gets event, then iterates over all components and sets destination.
 
-So component should have some flag: isController.
+So component should have some flag: isControlled.
 
 # Engine v4 Roadmap
 
