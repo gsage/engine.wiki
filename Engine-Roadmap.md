@@ -5,6 +5,7 @@
 New game starts with parsing initial save template.
 
 Save procedure should do the following:
+
 1. Save player entity fully.
 1. Additionally save player entity location and flags of quest system.
 1. Save all entities in the current location.
@@ -23,6 +24,7 @@ Save should contain:
 }
 ```
 #### Requirements
+
 1. All single instance entities should be stored in the indexed archive. (singe instance means that entity created only once, and once dead, should remain dead). Also every entity description should be stored in the separate file.
 1. Drop should be calculated randomly at the template parsing phase.
 1. Archive should have index of entities for each location.
@@ -30,6 +32,7 @@ Save should contain:
 ### Camera management
 
 #### Requirements
+
 1. Entity should have property: camera target.
 1. Scene builder should create camera, using setting from the parsed level description and create controller for it.
 
@@ -56,6 +59,7 @@ So component should have some flag: isController.
 ### Multithreading Support
 
 #### Requirements
+
 1. All systems should be easily synchronizable between each other.
 1. Render system should be executed in the separate thread.
 
